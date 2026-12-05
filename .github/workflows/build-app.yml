@@ -1,8 +1,8 @@
-name: Build Garuda Strike APK
+name: Ndiikyouya-Portofolio
 on:
   workflow_dispatch:
   push:
-    branches: [ main ]
+    branches: [ Real ]
 permissions:
   contents: read
   actions: read
